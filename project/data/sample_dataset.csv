@@ -1,0 +1,501 @@
+order_id,shipment_date,expected_delivery_date,actual_delivery_date,origin,destination,transport_mode,distance_km,weight_kg,weather_conditions,traffic_conditions,carrier,priority,delay_days,is_delayed
+ORD-10000,2023-12-13,2023-12-14,2023-12-14,Los Angeles,Toronto,Air,1020,158.69,Rainy,Moderate,Carrier-4,Normal,0,0
+ORD-10001,2023-01-04,2023-01-09,2023-01-09,Chicago,Toronto,Air,6074,1396.58,Stormy,High,Carrier-4,High,0,0
+ORD-10002,2023-08-24,2023-08-25,2023-08-25,Los Angeles,Toronto,Air,1791,2764.68,Foggy,High,Carrier-6,Normal,0,0
+ORD-10003,2023-07-14,2023-07-15,2023-07-15,Phoenix,Mumbai,Air,10915,4172.21,Clear,Moderate,Carrier-3,High,0,0
+ORD-10004,2023-05-06,2023-05-13,2023-05-13,Chicago,Mumbai,Road,6716,1357.04,Clear,Moderate,Carrier-4,High,0,0
+ORD-10005,2023-06-11,2023-06-13,2023-06-23,Houston,Mumbai,Air,6982,4424.57,Stormy,High,Carrier-8,Normal,10,1
+ORD-10006,2023-09-18,2023-09-25,2023-09-28,Boston,Tokyo,Road,12882,245.11,Stormy,Severe,Carrier-2,Normal,3,1
+ORD-10007,2023-01-06,2023-02-09,2023-02-18,Los Angeles,Singapore,Sea,13092,3208.4,Stormy,Severe,Carrier-2,High,9,1
+ORD-10008,2023-11-17,2023-11-26,2023-11-28,Phoenix,Dubai,Rail,3004,1875.83,Snowy,Moderate,Carrier-3,Low,2,1
+ORD-10009,2023-02-10,2023-02-14,2023-02-24,Los Angeles,Mumbai,Road,13869,355.37,Foggy,Moderate,Carrier-3,Normal,10,1
+ORD-10010,2023-10-04,2023-10-17,2023-10-17,Houston,Singapore,Rail,7037,4975.8,Snowy,Severe,Carrier-6,Critical,0,0
+ORD-10011,2023-04-28,2023-05-04,2023-05-04,Houston,London,Rail,1663,3542.13,Foggy,Low,Carrier-1,Normal,0,0
+ORD-10012,2023-04-20,2023-04-21,2023-04-29,Chicago,Mumbai,Air,4481,3925.25,Snowy,Moderate,Carrier-7,Normal,8,1
+ORD-10013,2023-12-11,2023-12-12,2023-12-13,Los Angeles,London,Air,7096,3643.79,Stormy,Severe,Carrier-2,Normal,1,1
+ORD-10014,2023-02-08,2023-03-12,2023-03-16,Boston,Tokyo,Sea,1328,3264.2,Stormy,Moderate,Carrier-1,Low,4,1
+ORD-10015,2023-03-26,2023-04-23,2023-04-23,Miami,London,Sea,6896,1333.36,Rainy,Severe,Carrier-8,High,0,0
+ORD-10016,2023-10-24,2023-10-31,2023-11-01,New York,Frankfurt,Rail,1436,260.21,Rainy,High,Carrier-8,Normal,1,1
+ORD-10017,2023-05-01,2023-05-06,2023-05-06,Miami,Tokyo,Air,9833,1238.61,Snowy,Low,Carrier-1,Low,0,0
+ORD-10018,2023-03-09,2023-03-18,2023-03-25,Phoenix,Mumbai,Rail,5680,4645.8,Rainy,High,Carrier-2,Low,7,1
+ORD-10019,2023-06-28,2023-07-04,2023-07-07,Los Angeles,Dubai,Rail,6554,1432.09,Snowy,Moderate,Carrier-8,High,3,1
+ORD-10020,2023-10-11,2023-10-16,2023-10-16,Chicago,Singapore,Air,5116,3028.1,Foggy,Low,Carrier-6,Normal,0,0
+ORD-10021,2023-01-23,2023-01-30,2023-01-30,New York,Frankfurt,Road,13134,662.79,Clear,Severe,Carrier-5,Normal,0,0
+ORD-10022,2023-10-07,2023-10-20,2023-10-23,New York,Frankfurt,Rail,10043,2767.1,Clear,Low,Carrier-7,Normal,3,1
+ORD-10023,2023-07-01,2023-07-04,2023-07-04,Miami,Sydney,Air,4378,4324.38,Rainy,Moderate,Carrier-3,Critical,0,0
+ORD-10024,2023-07-15,2023-07-17,2023-07-19,New York,Mumbai,Air,4144,1005.87,Rainy,High,Carrier-8,High,2,1
+ORD-10025,2023-05-23,2023-05-26,2023-05-28,Seattle,Toronto,Road,11633,4905.94,Rainy,Severe,Carrier-6,Low,2,1
+ORD-10026,2023-08-12,2023-08-15,2023-08-21,Los Angeles,Toronto,Air,9946,958.49,Clear,Severe,Carrier-1,Critical,6,1
+ORD-10027,2023-06-19,2023-06-24,2023-06-24,Seattle,Tokyo,Air,12292,4501.23,Stormy,Low,Carrier-5,Critical,0,0
+ORD-10028,2023-07-14,2023-07-21,2023-07-21,Chicago,Singapore,Road,7153,2744.21,Rainy,Moderate,Carrier-1,High,0,0
+ORD-10029,2023-08-31,2023-09-08,2023-09-17,Chicago,Tokyo,Road,5149,2582.11,Stormy,Severe,Carrier-6,Low,9,1
+ORD-10030,2023-11-09,2023-12-01,2023-12-09,Los Angeles,Mumbai,Sea,7290,4431.82,Clear,Low,Carrier-4,Critical,8,1
+ORD-10031,2023-04-23,2023-05-08,2023-05-08,Chicago,Mumbai,Rail,1322,2791.45,Clear,Low,Carrier-2,Critical,0,0
+ORD-10032,2023-08-17,2023-09-22,2023-10-01,Chicago,Mumbai,Sea,7873,1303.37,Snowy,Severe,Carrier-4,High,9,1
+ORD-10033,2023-10-04,2023-10-10,2023-10-16,Los Angeles,Sydney,Rail,2971,1163.99,Foggy,Moderate,Carrier-3,Normal,6,1
+ORD-10034,2023-07-19,2023-07-23,2023-07-30,New York,Toronto,Air,8314,39.42,Stormy,Severe,Carrier-6,High,7,1
+ORD-10035,2023-07-19,2023-07-31,2023-08-01,Seattle,Toronto,Rail,12364,833.57,Rainy,High,Carrier-8,Normal,1,1
+ORD-10036,2023-04-04,2023-04-08,2023-04-08,New York,Singapore,Air,6711,1643.49,Stormy,Moderate,Carrier-8,High,0,0
+ORD-10037,2023-01-27,2023-02-05,2023-02-14,Seattle,Dubai,Road,11151,352.41,Clear,Severe,Carrier-1,Low,9,1
+ORD-10038,2023-10-16,2023-11-26,2023-11-28,Houston,Mumbai,Sea,11960,1288.66,Rainy,Moderate,Carrier-6,Normal,2,1
+ORD-10039,2023-10-22,2023-10-24,2023-10-24,Miami,Toronto,Air,12214,999.67,Snowy,Low,Carrier-4,Low,0,0
+ORD-10040,2023-12-05,2023-12-09,2023-12-09,Seattle,Tokyo,Road,8789,3241.24,Clear,High,Carrier-1,Critical,0,0
+ORD-10041,2023-11-30,2023-12-15,2023-12-24,Phoenix,Mumbai,Rail,8116,2183.52,Stormy,Moderate,Carrier-5,High,9,1
+ORD-10042,2023-06-16,2023-07-09,2023-07-17,Chicago,Mumbai,Sea,3975,1780.58,Stormy,Severe,Carrier-5,High,8,1
+ORD-10043,2023-09-08,2023-09-15,2023-09-22,Houston,Mumbai,Road,11082,3562.09,Clear,Moderate,Carrier-8,Low,7,1
+ORD-10044,2023-06-26,2023-06-29,2023-07-08,Miami,Frankfurt,Air,6264,3517.25,Foggy,High,Carrier-5,High,9,1
+ORD-10045,2023-05-22,2023-05-28,2023-06-05,Phoenix,Tokyo,Road,14141,978.65,Clear,Moderate,Carrier-4,High,8,1
+ORD-10046,2023-12-24,2024-01-08,2024-01-08,Chicago,Mumbai,Sea,2180,4364.87,Clear,Low,Carrier-5,Critical,0,0
+ORD-10047,2023-07-25,2023-07-30,2023-08-01,Boston,Tokyo,Rail,9953,3150.93,Foggy,Severe,Carrier-1,Normal,2,1
+ORD-10048,2023-08-02,2023-09-16,2023-09-16,Houston,Toronto,Sea,7881,4543.44,Rainy,Low,Carrier-5,Critical,0,0
+ORD-10049,2023-05-16,2023-05-19,2023-05-19,Los Angeles,Sydney,Road,4429,877.33,Clear,Moderate,Carrier-2,Normal,0,0
+ORD-10050,2023-05-25,2023-05-29,2023-05-29,Boston,Tokyo,Air,11762,1174.78,Clear,Moderate,Carrier-5,Normal,0,0
+ORD-10051,2023-02-06,2023-02-21,2023-02-21,New York,Sydney,Rail,13486,1544.98,Rainy,High,Carrier-5,Critical,0,0
+ORD-10052,2023-01-21,2023-01-25,2023-02-04,Miami,Frankfurt,Air,10391,1259.34,Foggy,Severe,Carrier-2,Normal,10,1
+ORD-10053,2023-04-03,2023-04-06,2023-04-06,Miami,Mumbai,Air,1994,2355.35,Stormy,Severe,Carrier-7,High,0,0
+ORD-10054,2023-10-09,2023-10-14,2023-10-21,New York,Mumbai,Road,1942,1579.44,Stormy,Severe,Carrier-6,Low,7,1
+ORD-10055,2023-09-23,2023-10-08,2023-10-12,Seattle,Mumbai,Rail,10746,2215.78,Snowy,Severe,Carrier-1,Normal,4,1
+ORD-10056,2023-05-03,2023-05-10,2023-05-20,Chicago,Singapore,Road,9524,78.24,Stormy,Low,Carrier-7,Low,10,1
+ORD-10057,2023-05-30,2023-06-28,2023-06-28,Phoenix,Toronto,Sea,14176,2417.67,Rainy,Severe,Carrier-8,Normal,0,0
+ORD-10058,2023-05-22,2023-05-30,2023-05-30,Miami,Frankfurt,Rail,13405,2543.61,Snowy,Moderate,Carrier-1,High,0,0
+ORD-10059,2023-10-06,2023-10-16,2023-10-25,Miami,Mumbai,Road,5772,4349.31,Stormy,Severe,Carrier-4,Critical,9,1
+ORD-10060,2023-11-30,2023-12-16,2023-12-16,Chicago,Mumbai,Sea,1106,639.97,Stormy,Severe,Carrier-6,Low,0,0
+ORD-10061,2023-03-21,2023-03-26,2023-03-26,Los Angeles,Mumbai,Rail,13304,4846.33,Rainy,Severe,Carrier-6,Critical,0,0
+ORD-10062,2023-05-01,2023-05-04,2023-05-04,Phoenix,Dubai,Air,12735,460.99,Stormy,Low,Carrier-2,Low,0,0
+ORD-10063,2023-05-31,2023-06-05,2023-06-05,Seattle,Frankfurt,Rail,7556,736.39,Clear,High,Carrier-7,Normal,0,0
+ORD-10064,2023-03-15,2023-04-01,2023-04-01,Houston,Mumbai,Sea,10951,1277.35,Rainy,Severe,Carrier-5,Low,0,0
+ORD-10065,2023-06-03,2023-06-09,2023-06-09,Miami,Singapore,Rail,7984,4228.07,Stormy,High,Carrier-4,Critical,0,0
+ORD-10066,2023-06-01,2023-06-15,2023-06-15,New York,Toronto,Rail,4997,50.41,Foggy,High,Carrier-1,Critical,0,0
+ORD-10067,2023-12-04,2023-12-12,2023-12-12,Chicago,Tokyo,Road,10780,3235.24,Rainy,High,Carrier-5,Critical,0,0
+ORD-10068,2023-03-31,2023-04-05,2023-04-05,Houston,Sydney,Air,13386,2701.64,Foggy,High,Carrier-6,High,0,0
+ORD-10069,2023-02-08,2023-03-24,2023-03-24,Chicago,Dubai,Sea,14592,3384.86,Foggy,Low,Carrier-7,High,0,0
+ORD-10070,2023-10-27,2023-10-31,2023-11-05,Miami,Frankfurt,Air,2275,3377.43,Clear,Severe,Carrier-8,Low,5,1
+ORD-10071,2023-03-13,2023-03-17,2023-03-19,New York,London,Road,5486,4979.68,Stormy,High,Carrier-2,Low,2,1
+ORD-10072,2023-08-01,2023-08-20,2023-08-23,Los Angeles,Mumbai,Sea,10586,2046.5,Foggy,Severe,Carrier-5,Low,3,1
+ORD-10073,2023-07-08,2023-07-18,2023-07-18,Seattle,London,Road,7023,1386.65,Foggy,Low,Carrier-2,Critical,0,0
+ORD-10074,2023-10-17,2023-10-19,2023-10-19,Houston,Tokyo,Air,14095,3828.14,Foggy,Moderate,Carrier-4,Normal,0,0
+ORD-10075,2023-03-16,2023-04-24,2023-04-24,Chicago,Singapore,Sea,13582,880.74,Clear,High,Carrier-1,Normal,0,0
+ORD-10076,2023-03-06,2023-03-09,2023-03-10,Miami,Tokyo,Air,12716,327.15,Foggy,Low,Carrier-8,High,1,1
+ORD-10077,2023-01-16,2023-01-20,2023-01-20,New York,Mumbai,Air,14382,2014.07,Clear,High,Carrier-2,Critical,0,0
+ORD-10078,2023-11-16,2023-11-26,2023-12-01,Seattle,Toronto,Rail,10287,2657.48,Snowy,Moderate,Carrier-8,Critical,5,1
+ORD-10079,2023-07-24,2023-07-25,2023-08-02,Miami,Tokyo,Air,5620,2139.55,Stormy,Moderate,Carrier-5,High,8,1
+ORD-10080,2023-03-08,2023-03-25,2023-03-31,New York,Frankfurt,Sea,11477,619.93,Clear,Severe,Carrier-6,Critical,6,1
+ORD-10081,2023-04-25,2023-04-28,2023-05-06,Los Angeles,Frankfurt,Air,14350,2785.76,Clear,Moderate,Carrier-2,High,8,1
+ORD-10082,2023-06-23,2023-08-04,2023-08-09,Seattle,London,Sea,3472,4350.61,Foggy,Low,Carrier-7,Low,5,1
+ORD-10083,2023-06-09,2023-06-26,2023-07-02,Seattle,Tokyo,Sea,14972,272.52,Stormy,Severe,Carrier-3,Low,6,1
+ORD-10084,2023-09-20,2023-09-23,2023-09-27,Los Angeles,Frankfurt,Air,7543,563.34,Snowy,Severe,Carrier-8,High,4,1
+ORD-10085,2023-03-12,2023-03-14,2023-03-14,Phoenix,Singapore,Air,5875,608.72,Rainy,High,Carrier-8,Critical,0,0
+ORD-10086,2023-08-12,2023-09-08,2023-09-09,New York,Mumbai,Sea,1775,4311.93,Snowy,High,Carrier-7,Critical,1,1
+ORD-10087,2023-11-13,2023-11-18,2023-11-18,Boston,Frankfurt,Rail,1943,2189.19,Foggy,Moderate,Carrier-2,Normal,0,0
+ORD-10088,2023-02-09,2023-02-20,2023-02-23,Los Angeles,Dubai,Rail,13217,1753.38,Foggy,High,Carrier-3,Normal,3,1
+ORD-10089,2023-12-02,2023-12-04,2023-12-04,Los Angeles,Sydney,Air,13162,3143.46,Snowy,Moderate,Carrier-8,Critical,0,0
+ORD-10090,2023-10-30,2023-11-09,2023-11-14,New York,Frankfurt,Road,8812,380.21,Stormy,Severe,Carrier-8,Critical,5,1
+ORD-10091,2023-10-11,2023-10-12,2023-10-12,New York,Mumbai,Air,13768,2862.57,Clear,Severe,Carrier-4,High,0,0
+ORD-10092,2023-02-13,2023-02-25,2023-02-25,Chicago,London,Rail,4559,3541.03,Clear,High,Carrier-8,Normal,0,0
+ORD-10093,2023-01-27,2023-02-03,2023-02-03,Seattle,Tokyo,Road,5901,481.58,Stormy,High,Carrier-7,High,0,0
+ORD-10094,2023-06-08,2023-06-13,2023-06-13,Miami,Sydney,Road,10249,3547.08,Clear,Moderate,Carrier-2,High,0,0
+ORD-10095,2023-08-05,2023-08-20,2023-08-20,Seattle,London,Rail,6440,1551.24,Snowy,Low,Carrier-4,High,0,0
+ORD-10096,2023-02-21,2023-02-28,2023-02-28,New York,Frankfurt,Rail,14858,3833.87,Clear,High,Carrier-3,Critical,0,0
+ORD-10097,2023-08-16,2023-09-05,2023-09-09,Phoenix,Mumbai,Sea,4333,2674.72,Clear,Severe,Carrier-5,Critical,4,1
+ORD-10098,2023-03-24,2023-04-29,2023-05-06,Houston,Sydney,Sea,14803,1257.52,Foggy,Severe,Carrier-8,High,7,1
+ORD-10099,2023-09-20,2023-09-25,2023-09-25,Chicago,Toronto,Air,2002,4732.6,Clear,Moderate,Carrier-4,Critical,0,0
+ORD-10100,2023-07-11,2023-07-14,2023-07-16,Houston,London,Road,5721,4654.82,Snowy,High,Carrier-6,Normal,2,1
+ORD-10101,2023-01-10,2023-02-03,2023-02-05,Phoenix,Dubai,Sea,14180,756.1,Stormy,Severe,Carrier-7,Low,2,1
+ORD-10102,2023-11-15,2023-11-19,2023-11-19,Boston,Tokyo,Road,2316,4185.07,Rainy,Severe,Carrier-8,Low,0,0
+ORD-10103,2023-04-06,2023-04-30,2023-05-07,Los Angeles,Frankfurt,Sea,1608,4767.48,Snowy,High,Carrier-1,Critical,7,1
+ORD-10104,2023-02-04,2023-02-14,2023-02-14,Seattle,Dubai,Rail,12508,3288.95,Foggy,Low,Carrier-2,High,0,0
+ORD-10105,2023-09-03,2023-09-29,2023-09-29,Chicago,Sydney,Sea,1533,3583.06,Rainy,Severe,Carrier-8,Low,0,0
+ORD-10106,2023-10-06,2023-10-12,2023-10-12,Boston,Singapore,Road,1099,3768.92,Foggy,High,Carrier-4,High,0,0
+ORD-10107,2023-07-24,2023-08-01,2023-08-01,Boston,Toronto,Road,6054,4868.88,Clear,High,Carrier-8,Critical,0,0
+ORD-10108,2023-04-03,2023-04-07,2023-04-07,Phoenix,Frankfurt,Road,2180,409.54,Clear,Severe,Carrier-5,High,0,0
+ORD-10109,2023-11-11,2023-11-18,2023-11-24,Miami,Singapore,Rail,10977,4900.34,Stormy,High,Carrier-1,Low,6,1
+ORD-10110,2023-05-01,2023-05-06,2023-05-08,Seattle,Frankfurt,Rail,6772,4747.84,Rainy,Severe,Carrier-1,Normal,2,1
+ORD-10111,2023-06-10,2023-06-16,2023-06-23,Phoenix,Dubai,Rail,2358,139.31,Snowy,Moderate,Carrier-3,Critical,7,1
+ORD-10112,2023-05-27,2023-06-05,2023-06-05,Boston,Dubai,Rail,2509,687.28,Stormy,Moderate,Carrier-2,Critical,0,0
+ORD-10113,2023-05-29,2023-06-15,2023-06-15,Phoenix,Sydney,Sea,12162,3550.72,Foggy,Low,Carrier-3,High,0,0
+ORD-10114,2023-07-08,2023-07-29,2023-08-08,Boston,Sydney,Sea,10526,4422.39,Stormy,Low,Carrier-2,High,10,1
+ORD-10115,2023-11-25,2023-12-06,2023-12-12,Los Angeles,Mumbai,Rail,8132,3403.74,Snowy,Low,Carrier-6,Normal,6,1
+ORD-10116,2023-06-15,2023-07-13,2023-07-16,Houston,Frankfurt,Sea,9001,4475.68,Snowy,Moderate,Carrier-2,High,3,1
+ORD-10117,2023-03-28,2023-04-20,2023-04-20,Chicago,Sydney,Sea,11292,3126.15,Foggy,Low,Carrier-6,Low,0,0
+ORD-10118,2023-01-16,2023-01-17,2023-01-17,Boston,Singapore,Air,11017,4783.68,Rainy,Severe,Carrier-8,Normal,0,0
+ORD-10119,2023-04-15,2023-04-20,2023-04-28,Seattle,Sydney,Rail,5621,4308.81,Rainy,Severe,Carrier-6,High,8,1
+ORD-10120,2023-03-04,2023-03-17,2023-03-25,Phoenix,Mumbai,Rail,4561,712.98,Snowy,Low,Carrier-1,High,8,1
+ORD-10121,2023-09-13,2023-09-20,2023-09-23,Boston,Mumbai,Rail,14902,1549.62,Foggy,High,Carrier-1,Low,3,1
+ORD-10122,2023-09-11,2023-09-19,2023-09-24,Boston,Singapore,Rail,9293,50.81,Snowy,High,Carrier-2,Critical,5,1
+ORD-10123,2023-10-15,2023-11-22,2023-12-02,Houston,Frankfurt,Sea,9564,1450.12,Foggy,Low,Carrier-7,Critical,10,1
+ORD-10124,2023-10-13,2023-10-17,2023-10-23,Seattle,Sydney,Road,3761,3016.29,Clear,Severe,Carrier-7,Low,6,1
+ORD-10125,2023-03-13,2023-03-14,2023-03-23,Seattle,Frankfurt,Air,3162,1970.84,Snowy,Severe,Carrier-5,High,9,1
+ORD-10126,2023-08-02,2023-08-07,2023-08-07,Phoenix,London,Rail,10279,2378.21,Foggy,High,Carrier-4,Low,0,0
+ORD-10127,2023-12-25,2024-01-01,2024-01-01,Los Angeles,Dubai,Rail,810,2210.78,Rainy,Low,Carrier-7,Normal,0,0
+ORD-10128,2023-12-06,2023-12-11,2023-12-11,Boston,Toronto,Rail,5640,4783.86,Rainy,Moderate,Carrier-8,High,0,0
+ORD-10129,2023-04-26,2023-05-06,2023-05-06,Phoenix,Singapore,Road,12049,1044.32,Rainy,High,Carrier-8,High,0,0
+ORD-10130,2023-07-22,2023-07-31,2023-07-31,Seattle,Sydney,Rail,5258,219.91,Clear,Severe,Carrier-2,High,0,0
+ORD-10131,2023-12-23,2023-12-31,2023-12-31,Phoenix,Sydney,Rail,2289,3082.23,Rainy,High,Carrier-4,Normal,0,0
+ORD-10132,2023-02-21,2023-02-26,2023-03-06,Chicago,London,Air,9516,4889.77,Clear,Severe,Carrier-3,Critical,8,1
+ORD-10133,2023-02-15,2023-02-24,2023-02-24,Houston,London,Rail,3368,2095.25,Foggy,High,Carrier-3,Low,0,0
+ORD-10134,2023-02-24,2023-03-01,2023-03-01,Seattle,Singapore,Rail,7944,4945.61,Clear,High,Carrier-8,Normal,0,0
+ORD-10135,2023-04-06,2023-04-16,2023-04-16,New York,Frankfurt,Rail,13455,1482.17,Rainy,Severe,Carrier-4,Normal,0,0
+ORD-10136,2023-09-02,2023-09-08,2023-09-11,Seattle,Dubai,Rail,611,1311.32,Stormy,Low,Carrier-4,Critical,3,1
+ORD-10137,2023-08-27,2023-08-30,2023-09-01,Phoenix,Sydney,Road,7142,3433.51,Foggy,Moderate,Carrier-5,Low,2,1
+ORD-10138,2023-07-11,2023-07-17,2023-07-27,Miami,Mumbai,Road,12908,2692.21,Rainy,Severe,Carrier-4,Normal,10,1
+ORD-10139,2023-09-16,2023-09-21,2023-09-30,Houston,Sydney,Air,3195,1647.31,Snowy,Low,Carrier-8,Low,9,1
+ORD-10140,2023-08-01,2023-08-31,2023-09-09,Boston,London,Sea,9655,2317.27,Stormy,Low,Carrier-5,Low,9,1
+ORD-10141,2023-12-25,2024-01-02,2024-01-08,Los Angeles,London,Rail,1630,4930.82,Snowy,Low,Carrier-8,Low,6,1
+ORD-10142,2023-07-15,2023-07-20,2023-07-20,Boston,Toronto,Road,6654,410.45,Stormy,High,Carrier-3,High,0,0
+ORD-10143,2023-01-12,2023-01-14,2023-01-14,Phoenix,Mumbai,Air,11534,3598.28,Rainy,Moderate,Carrier-7,Critical,0,0
+ORD-10144,2023-02-27,2023-03-28,2023-03-28,New York,Toronto,Sea,10574,3832.61,Foggy,Moderate,Carrier-1,Normal,0,0
+ORD-10145,2023-07-25,2023-08-12,2023-08-13,Boston,Dubai,Sea,9343,1094.17,Snowy,Low,Carrier-1,Normal,1,1
+ORD-10146,2023-12-05,2023-12-13,2023-12-16,Houston,Toronto,Road,5423,1383.02,Snowy,High,Carrier-3,Critical,3,1
+ORD-10147,2023-07-12,2023-07-25,2023-07-30,Chicago,Mumbai,Rail,4448,4248.21,Foggy,Severe,Carrier-5,Normal,5,1
+ORD-10148,2023-04-15,2023-04-26,2023-05-01,Seattle,Tokyo,Rail,7869,4237.2,Snowy,Moderate,Carrier-2,Normal,5,1
+ORD-10149,2023-06-20,2023-06-23,2023-06-23,Phoenix,London,Air,3970,4686.43,Rainy,Moderate,Carrier-2,Critical,0,0
+ORD-10150,2023-07-14,2023-08-20,2023-08-20,Boston,Frankfurt,Sea,5553,1315.19,Rainy,High,Carrier-8,Critical,0,0
+ORD-10151,2023-04-24,2023-04-28,2023-05-08,Chicago,London,Air,4772,2771.02,Foggy,High,Carrier-7,High,10,1
+ORD-10152,2023-05-12,2023-06-06,2023-06-12,Boston,Mumbai,Sea,8050,849.49,Snowy,Moderate,Carrier-6,Normal,6,1
+ORD-10153,2023-02-08,2023-03-10,2023-03-10,New York,London,Sea,7256,696.08,Clear,Low,Carrier-4,Low,0,0
+ORD-10154,2023-01-09,2023-01-30,2023-01-30,New York,Toronto,Sea,694,93.46,Clear,Severe,Carrier-5,High,0,0
+ORD-10155,2023-05-04,2023-05-09,2023-05-09,Houston,Singapore,Air,13856,1778.66,Clear,Low,Carrier-7,Low,0,0
+ORD-10156,2023-11-29,2023-12-05,2023-12-05,New York,Tokyo,Road,7140,1902.53,Foggy,Low,Carrier-8,Low,0,0
+ORD-10157,2023-01-22,2023-01-24,2023-01-24,Houston,Dubai,Air,14723,3464.52,Foggy,Low,Carrier-8,High,0,0
+ORD-10158,2023-01-09,2023-01-10,2023-01-16,Houston,Sydney,Air,12824,4105.25,Snowy,Low,Carrier-7,Low,6,1
+ORD-10159,2023-12-19,2023-12-25,2023-12-28,Los Angeles,Frankfurt,Road,1379,497.45,Stormy,High,Carrier-4,Low,3,1
+ORD-10160,2023-08-19,2023-08-28,2023-08-28,Boston,Dubai,Road,6329,2769.66,Clear,High,Carrier-7,Critical,0,0
+ORD-10161,2024-01-01,2024-02-06,2024-02-06,Los Angeles,Tokyo,Sea,4890,779.56,Snowy,High,Carrier-3,Critical,0,0
+ORD-10162,2023-02-22,2023-02-26,2023-03-03,Chicago,Tokyo,Road,3570,2160.59,Foggy,Severe,Carrier-7,Low,5,1
+ORD-10163,2023-01-07,2023-01-08,2023-01-08,Phoenix,Toronto,Air,6853,3898.05,Snowy,High,Carrier-4,Normal,0,0
+ORD-10164,2023-08-11,2023-08-20,2023-08-23,Phoenix,Toronto,Rail,5411,2426.31,Foggy,Severe,Carrier-2,High,3,1
+ORD-10165,2023-06-05,2023-06-15,2023-06-18,New York,Toronto,Road,5943,4209.65,Snowy,Moderate,Carrier-7,High,3,1
+ORD-10166,2023-04-01,2023-04-10,2023-04-10,Miami,Frankfurt,Rail,5275,3677.02,Foggy,Moderate,Carrier-8,Normal,0,0
+ORD-10167,2023-10-07,2023-10-16,2023-10-16,Chicago,London,Road,12414,2313.49,Clear,Moderate,Carrier-4,Critical,0,0
+ORD-10168,2023-05-04,2023-05-13,2023-05-13,Phoenix,Sydney,Road,12218,2121.41,Stormy,Moderate,Carrier-7,Low,0,0
+ORD-10169,2023-12-26,2024-01-08,2024-01-14,Los Angeles,Tokyo,Rail,13098,1248.67,Snowy,Severe,Carrier-6,Normal,6,1
+ORD-10170,2023-04-24,2023-04-29,2023-05-04,Houston,Mumbai,Air,6629,1961.76,Stormy,Low,Carrier-3,High,5,1
+ORD-10171,2023-03-14,2023-03-18,2023-03-18,Seattle,Singapore,Air,6120,2282.11,Clear,Low,Carrier-4,Critical,0,0
+ORD-10172,2023-01-12,2023-01-22,2023-01-24,Seattle,Tokyo,Road,11594,4002.25,Foggy,Low,Carrier-4,Normal,2,1
+ORD-10173,2023-11-24,2023-12-26,2023-12-29,Miami,Toronto,Sea,978,3689.57,Rainy,Severe,Carrier-4,Critical,3,1
+ORD-10174,2023-10-02,2023-10-10,2023-10-10,Chicago,Frankfurt,Rail,5840,993.4,Foggy,Low,Carrier-2,High,0,0
+ORD-10175,2023-06-30,2023-07-14,2023-07-20,Boston,Sydney,Rail,13832,3371.21,Stormy,Severe,Carrier-5,Low,6,1
+ORD-10176,2023-03-14,2023-04-01,2023-04-01,Miami,Toronto,Sea,10271,697.96,Clear,Moderate,Carrier-7,Critical,0,0
+ORD-10177,2023-06-11,2023-07-16,2023-07-19,Boston,London,Sea,14680,1801.61,Rainy,Severe,Carrier-1,Critical,3,1
+ORD-10178,2023-08-01,2023-09-11,2023-09-19,Boston,Mumbai,Sea,3240,422.53,Snowy,Severe,Carrier-1,Normal,8,1
+ORD-10179,2023-10-17,2023-10-23,2023-10-23,Boston,Tokyo,Road,9883,579.89,Foggy,Moderate,Carrier-6,Low,0,0
+ORD-10180,2023-01-17,2023-01-23,2023-01-23,Boston,Singapore,Rail,6211,4312.38,Rainy,High,Carrier-2,Critical,0,0
+ORD-10181,2023-04-16,2023-04-18,2023-04-18,Houston,London,Air,9840,1760.57,Stormy,Moderate,Carrier-5,Normal,0,0
+ORD-10182,2023-07-30,2023-08-06,2023-08-06,New York,Singapore,Road,14705,3282.92,Clear,Moderate,Carrier-3,Normal,0,0
+ORD-10183,2023-11-18,2023-12-29,2024-01-03,Miami,Toronto,Sea,7905,386.83,Stormy,Severe,Carrier-2,Critical,5,1
+ORD-10184,2023-02-17,2023-02-27,2023-02-27,Boston,Frankfurt,Road,14428,326.02,Snowy,Low,Carrier-7,Normal,0,0
+ORD-10185,2023-03-08,2023-03-18,2023-03-18,Boston,Frankfurt,Rail,11682,3813.65,Foggy,High,Carrier-1,Low,0,0
+ORD-10186,2023-08-08,2023-08-20,2023-08-20,Houston,Sydney,Rail,14953,3253.49,Stormy,Low,Carrier-3,High,0,0
+ORD-10187,2023-06-06,2023-06-09,2023-06-09,Houston,Toronto,Air,11239,465.08,Rainy,Low,Carrier-2,Low,0,0
+ORD-10188,2023-03-03,2023-03-20,2023-03-26,Miami,Sydney,Sea,8326,363.43,Rainy,Severe,Carrier-7,Low,6,1
+ORD-10189,2023-03-10,2023-03-11,2023-03-11,Chicago,Tokyo,Air,9191,2820.82,Rainy,Severe,Carrier-3,Critical,0,0
+ORD-10190,2023-02-14,2023-02-19,2023-02-19,Los Angeles,Sydney,Road,12828,624.55,Snowy,Severe,Carrier-7,High,0,0
+ORD-10191,2023-11-04,2023-11-12,2023-11-22,Phoenix,London,Rail,14391,4236.88,Foggy,Low,Carrier-5,Normal,10,1
+ORD-10192,2023-11-23,2023-12-17,2023-12-25,Los Angeles,London,Sea,6416,4670.28,Stormy,Severe,Carrier-3,Critical,8,1
+ORD-10193,2023-01-08,2023-01-20,2023-01-20,Phoenix,Dubai,Rail,1152,4613.67,Clear,Low,Carrier-7,High,0,0
+ORD-10194,2023-02-10,2023-02-16,2023-02-21,Houston,Sydney,Rail,9288,1640.48,Snowy,Moderate,Carrier-2,High,5,1
+ORD-10195,2023-01-29,2023-02-04,2023-02-14,Phoenix,Sydney,Rail,2456,73.2,Stormy,Low,Carrier-3,Low,10,1
+ORD-10196,2023-05-18,2023-07-02,2023-07-05,Los Angeles,London,Sea,5988,4037.47,Snowy,High,Carrier-5,Low,3,1
+ORD-10197,2023-03-27,2023-03-31,2023-04-10,Seattle,Sydney,Road,4679,3868.91,Stormy,High,Carrier-2,Normal,10,1
+ORD-10198,2023-04-02,2023-04-03,2023-04-06,New York,Toronto,Air,4178,1615.79,Clear,Severe,Carrier-7,High,3,1
+ORD-10199,2023-01-24,2023-02-01,2023-02-10,Miami,Tokyo,Road,14868,2330.82,Snowy,Low,Carrier-5,High,9,1
+ORD-10200,2023-11-15,2023-11-25,2023-11-30,Houston,Mumbai,Road,6533,2962.54,Foggy,Moderate,Carrier-8,Normal,5,1
+ORD-10201,2023-12-22,2024-01-06,2024-01-06,New York,Frankfurt,Sea,523,3797.06,Rainy,High,Carrier-7,High,0,0
+ORD-10202,2023-03-14,2023-03-16,2023-03-16,Phoenix,Tokyo,Air,1219,4607.16,Stormy,Low,Carrier-7,High,0,0
+ORD-10203,2023-02-01,2023-02-14,2023-02-24,Miami,Sydney,Rail,4379,1465.46,Rainy,Severe,Carrier-6,Critical,10,1
+ORD-10204,2023-02-25,2023-03-04,2023-03-14,Chicago,Tokyo,Road,3193,2253.34,Clear,Moderate,Carrier-6,Critical,10,1
+ORD-10205,2023-02-16,2023-02-21,2023-02-23,Chicago,Singapore,Air,14039,3526.48,Foggy,Severe,Carrier-1,Normal,2,1
+ORD-10206,2023-05-14,2023-05-20,2023-05-20,Chicago,London,Road,7125,4274.46,Stormy,Low,Carrier-4,Low,0,0
+ORD-10207,2023-04-24,2023-04-30,2023-04-30,Chicago,Dubai,Rail,13995,2008.9,Clear,Low,Carrier-2,High,0,0
+ORD-10208,2023-03-04,2023-03-05,2023-03-11,New York,Mumbai,Air,1329,848.27,Stormy,Moderate,Carrier-7,Critical,6,1
+ORD-10209,2023-05-21,2023-05-28,2023-05-28,Phoenix,Mumbai,Rail,14974,751.67,Foggy,Moderate,Carrier-4,High,0,0
+ORD-10210,2023-08-03,2023-08-08,2023-08-08,Houston,Dubai,Rail,10834,4970.5,Clear,High,Carrier-1,Critical,0,0
+ORD-10211,2023-01-14,2023-01-24,2023-01-27,Seattle,Dubai,Road,980,4479.87,Snowy,High,Carrier-5,Low,3,1
+ORD-10212,2023-05-17,2023-05-24,2023-05-24,New York,Dubai,Rail,9932,4234.06,Clear,Moderate,Carrier-7,High,0,0
+ORD-10213,2023-06-30,2023-07-22,2023-07-22,Chicago,Dubai,Sea,14208,4940.15,Snowy,Low,Carrier-8,High,0,0
+ORD-10214,2023-01-01,2023-01-17,2023-01-25,Seattle,Dubai,Sea,13712,661.14,Rainy,Moderate,Carrier-3,High,8,1
+ORD-10215,2023-07-11,2023-07-12,2023-07-12,Miami,Tokyo,Air,6014,1515.81,Snowy,High,Carrier-3,Normal,0,0
+ORD-10216,2023-03-31,2023-04-07,2023-04-17,Miami,Singapore,Rail,12525,3445.61,Snowy,High,Carrier-3,Normal,10,1
+ORD-10217,2023-11-10,2023-11-15,2023-11-15,Houston,Tokyo,Air,8629,711.81,Snowy,High,Carrier-2,Normal,0,0
+ORD-10218,2023-05-08,2023-05-12,2023-05-16,Los Angeles,Frankfurt,Road,4705,3937.23,Foggy,Severe,Carrier-1,Low,4,1
+ORD-10219,2023-06-29,2023-07-06,2023-07-06,Miami,Tokyo,Rail,14079,2402.65,Stormy,Severe,Carrier-4,Normal,0,0
+ORD-10220,2023-02-07,2023-02-16,2023-02-18,Seattle,Sydney,Rail,6651,812.91,Clear,High,Carrier-2,Low,2,1
+ORD-10221,2023-08-11,2023-08-21,2023-08-21,Chicago,London,Road,2159,1662.16,Stormy,Moderate,Carrier-4,Critical,0,0
+ORD-10222,2023-09-09,2023-09-15,2023-09-15,Chicago,London,Road,6411,29.04,Clear,Severe,Carrier-2,High,0,0
+ORD-10223,2023-08-31,2023-09-08,2023-09-08,Los Angeles,Singapore,Rail,13359,1993.36,Rainy,High,Carrier-8,High,0,0
+ORD-10224,2023-05-15,2023-05-20,2023-05-21,Boston,Mumbai,Air,4815,1138.95,Stormy,High,Carrier-5,Low,1,1
+ORD-10225,2023-09-25,2023-10-12,2023-10-19,Miami,Mumbai,Sea,9883,4409.45,Stormy,Moderate,Carrier-8,High,7,1
+ORD-10226,2023-03-30,2023-04-03,2023-04-11,Chicago,Dubai,Air,13745,971.7,Snowy,Moderate,Carrier-1,Critical,8,1
+ORD-10227,2023-02-04,2023-02-08,2023-02-08,Los Angeles,Toronto,Air,9615,1992.8,Foggy,High,Carrier-6,High,0,0
+ORD-10228,2023-10-26,2023-11-01,2023-11-11,Los Angeles,Tokyo,Rail,9719,3899.93,Stormy,Moderate,Carrier-5,High,10,1
+ORD-10229,2023-07-26,2023-08-09,2023-08-14,Chicago,Toronto,Rail,1135,1985.01,Snowy,Severe,Carrier-6,Normal,5,1
+ORD-10230,2023-06-05,2023-06-09,2023-06-09,Phoenix,Singapore,Air,14309,2463.18,Clear,High,Carrier-2,Normal,0,0
+ORD-10231,2023-04-07,2023-05-15,2023-05-17,Boston,Dubai,Sea,13999,2041.78,Foggy,Severe,Carrier-8,High,2,1
+ORD-10232,2023-10-19,2023-10-24,2023-11-02,New York,Sydney,Air,3658,4377.15,Foggy,Severe,Carrier-4,Low,9,1
+ORD-10233,2023-09-16,2023-10-15,2023-10-23,Miami,Tokyo,Sea,11660,162.51,Rainy,High,Carrier-6,Critical,8,1
+ORD-10234,2023-12-19,2024-01-02,2024-01-07,Los Angeles,Singapore,Rail,949,1938.96,Snowy,High,Carrier-3,Normal,5,1
+ORD-10235,2023-12-16,2024-01-21,2024-01-21,New York,Mumbai,Sea,2667,3240.38,Stormy,Low,Carrier-1,Normal,0,0
+ORD-10236,2023-06-28,2023-07-05,2023-07-05,Boston,Singapore,Road,4075,2338.82,Foggy,Severe,Carrier-7,Low,0,0
+ORD-10237,2023-09-04,2023-09-09,2023-09-11,Los Angeles,Frankfurt,Air,5029,3206.57,Snowy,High,Carrier-5,High,2,1
+ORD-10238,2023-01-14,2023-01-20,2023-01-23,Boston,Singapore,Road,4750,4535.49,Snowy,Severe,Carrier-7,Critical,3,1
+ORD-10239,2023-12-10,2023-12-15,2023-12-15,Seattle,Singapore,Air,14351,858.23,Rainy,Severe,Carrier-3,High,0,0
+ORD-10240,2023-04-24,2023-04-28,2023-04-28,Seattle,Dubai,Air,12693,4358.45,Rainy,High,Carrier-7,High,0,0
+ORD-10241,2023-10-25,2023-11-01,2023-11-11,Los Angeles,Mumbai,Road,3687,2507.38,Clear,Severe,Carrier-7,High,10,1
+ORD-10242,2023-08-23,2023-08-30,2023-09-09,Chicago,Frankfurt,Rail,14629,3581.19,Rainy,High,Carrier-2,Critical,10,1
+ORD-10243,2023-10-23,2023-10-26,2023-10-29,Chicago,Mumbai,Road,13364,3820.21,Stormy,High,Carrier-2,Normal,3,1
+ORD-10244,2023-07-11,2023-07-23,2023-07-27,New York,Frankfurt,Rail,12900,4167.81,Stormy,Low,Carrier-4,Low,4,1
+ORD-10245,2023-10-29,2023-10-31,2023-10-31,Phoenix,Sydney,Air,1569,4120.98,Rainy,Low,Carrier-5,High,0,0
+ORD-10246,2023-09-08,2023-09-19,2023-09-19,Seattle,Dubai,Rail,3201,4740.94,Rainy,High,Carrier-7,Low,0,0
+ORD-10247,2023-07-12,2023-08-19,2023-08-20,Phoenix,London,Sea,10230,4973.45,Clear,Moderate,Carrier-2,Low,1,1
+ORD-10248,2023-03-20,2023-03-21,2023-03-21,Houston,London,Air,5433,2110.15,Clear,High,Carrier-2,High,0,0
+ORD-10249,2023-09-12,2023-10-23,2023-10-25,Houston,Dubai,Sea,13246,1322.34,Snowy,Low,Carrier-4,High,2,1
+ORD-10250,2023-09-04,2023-09-17,2023-09-17,Seattle,Dubai,Rail,544,73.62,Stormy,Moderate,Carrier-2,Low,0,0
+ORD-10251,2023-11-26,2023-12-09,2023-12-09,Houston,Mumbai,Rail,5350,1327.98,Clear,Low,Carrier-1,Low,0,0
+ORD-10252,2023-02-18,2023-04-01,2023-04-01,New York,London,Sea,14459,700.59,Foggy,Severe,Carrier-3,High,0,0
+ORD-10253,2023-07-24,2023-07-31,2023-08-07,Boston,Singapore,Road,14192,1934.72,Foggy,High,Carrier-8,Critical,7,1
+ORD-10254,2023-09-05,2023-09-24,2023-09-24,Boston,Sydney,Sea,10515,1904.96,Clear,Severe,Carrier-6,Low,0,0
+ORD-10255,2023-12-02,2024-01-15,2024-01-20,Seattle,London,Sea,12043,4342.98,Stormy,Severe,Carrier-4,High,5,1
+ORD-10256,2023-11-10,2023-11-14,2023-11-23,New York,London,Air,11041,4672.51,Foggy,Severe,Carrier-8,Critical,9,1
+ORD-10257,2023-01-26,2023-03-06,2023-03-06,Houston,Toronto,Sea,7107,4087.35,Rainy,High,Carrier-2,Critical,0,0
+ORD-10258,2023-12-01,2023-12-13,2023-12-21,New York,Tokyo,Rail,7109,2067.57,Stormy,High,Carrier-1,Low,8,1
+ORD-10259,2023-04-25,2023-05-01,2023-05-02,Boston,Frankfurt,Road,9677,3839.41,Stormy,High,Carrier-8,High,1,1
+ORD-10260,2023-05-30,2023-06-04,2023-06-04,Seattle,Tokyo,Rail,1250,4485.42,Foggy,High,Carrier-8,Normal,0,0
+ORD-10261,2023-06-23,2023-07-01,2023-07-05,Los Angeles,Toronto,Rail,1261,4633.87,Clear,Severe,Carrier-2,Critical,4,1
+ORD-10262,2023-08-10,2023-08-22,2023-08-22,Boston,Sydney,Rail,11834,2896.99,Clear,Low,Carrier-3,Low,0,0
+ORD-10263,2023-12-21,2024-01-03,2024-01-03,Houston,Singapore,Rail,7018,4818.33,Stormy,Severe,Carrier-5,Critical,0,0
+ORD-10264,2024-01-01,2024-01-29,2024-02-08,Phoenix,Frankfurt,Sea,11516,672.03,Foggy,Moderate,Carrier-3,High,10,1
+ORD-10265,2023-05-27,2023-05-30,2023-06-08,Miami,London,Air,9064,541.29,Snowy,Severe,Carrier-7,Normal,9,1
+ORD-10266,2023-12-20,2023-12-21,2023-12-22,Phoenix,Dubai,Air,12846,2710.45,Foggy,High,Carrier-6,Critical,1,1
+ORD-10267,2023-12-21,2023-12-26,2023-12-31,New York,Toronto,Air,6849,2088.67,Snowy,Severe,Carrier-6,Low,5,1
+ORD-10268,2023-04-10,2023-04-13,2023-04-13,Phoenix,Mumbai,Air,3406,4917.43,Foggy,Moderate,Carrier-2,Normal,0,0
+ORD-10269,2023-03-24,2023-04-11,2023-04-14,Phoenix,London,Sea,5915,2336.99,Stormy,High,Carrier-3,Low,3,1
+ORD-10270,2023-10-09,2023-11-12,2023-11-22,Seattle,Tokyo,Sea,13345,3541.33,Snowy,High,Carrier-4,Normal,10,1
+ORD-10271,2023-04-20,2023-04-25,2023-04-29,Seattle,Frankfurt,Air,6411,1474.94,Snowy,Severe,Carrier-8,Low,4,1
+ORD-10272,2023-12-16,2023-12-19,2023-12-19,Seattle,Toronto,Air,13545,4725.49,Snowy,Moderate,Carrier-7,High,0,0
+ORD-10273,2023-11-30,2023-12-08,2023-12-13,Houston,Frankfurt,Road,8919,420.9,Snowy,Severe,Carrier-2,Normal,5,1
+ORD-10274,2023-11-28,2023-11-29,2023-12-06,Los Angeles,Sydney,Air,889,2301.53,Stormy,Low,Carrier-6,Low,7,1
+ORD-10275,2023-04-27,2023-04-28,2023-04-28,Phoenix,Toronto,Air,6857,2261.12,Snowy,Low,Carrier-7,Critical,0,0
+ORD-10276,2023-10-27,2023-10-31,2023-10-31,New York,Tokyo,Road,6360,4640.96,Clear,Low,Carrier-2,High,0,0
+ORD-10277,2023-01-16,2023-01-23,2023-01-23,Boston,Sydney,Road,9240,1107.13,Stormy,Severe,Carrier-7,High,0,0
+ORD-10278,2023-10-21,2023-11-26,2023-11-27,Miami,Tokyo,Sea,5492,1058.16,Snowy,Moderate,Carrier-6,Normal,1,1
+ORD-10279,2023-12-10,2023-12-17,2023-12-20,New York,Mumbai,Rail,11062,2752.83,Rainy,High,Carrier-5,Low,3,1
+ORD-10280,2023-05-01,2023-05-11,2023-05-11,Los Angeles,Singapore,Road,10650,358.35,Foggy,Moderate,Carrier-4,High,0,0
+ORD-10281,2023-08-08,2023-08-22,2023-08-22,Chicago,London,Rail,5631,1238.41,Rainy,High,Carrier-4,Critical,0,0
+ORD-10282,2023-09-07,2023-09-15,2023-09-20,Los Angeles,Sydney,Road,11076,3037.07,Stormy,Severe,Carrier-5,Normal,5,1
+ORD-10283,2023-10-24,2023-12-01,2023-12-01,Miami,Dubai,Sea,1100,2762.45,Clear,Low,Carrier-8,Normal,0,0
+ORD-10284,2023-01-06,2023-01-13,2023-01-22,Houston,Sydney,Road,12906,2575.54,Stormy,Low,Carrier-8,Normal,9,1
+ORD-10285,2023-04-29,2023-06-13,2023-06-21,Los Angeles,Singapore,Sea,6552,1177.75,Foggy,Low,Carrier-4,High,8,1
+ORD-10286,2023-11-21,2023-11-26,2023-12-05,Phoenix,Singapore,Rail,9980,2726.31,Clear,High,Carrier-3,Critical,9,1
+ORD-10287,2023-04-25,2023-05-08,2023-05-08,Miami,Frankfurt,Rail,13889,4339.92,Foggy,Severe,Carrier-8,Critical,0,0
+ORD-10288,2023-04-19,2023-04-24,2023-04-29,Chicago,Sydney,Air,3078,1817.49,Rainy,Moderate,Carrier-2,Normal,5,1
+ORD-10289,2023-11-28,2023-12-10,2023-12-13,Miami,London,Rail,4492,225.29,Stormy,Severe,Carrier-3,Normal,3,1
+ORD-10290,2023-07-27,2023-08-01,2023-08-01,New York,Singapore,Air,1904,1090.8,Foggy,Moderate,Carrier-8,Critical,0,0
+ORD-10291,2023-09-19,2023-10-30,2023-10-30,Phoenix,Sydney,Sea,12365,3431.1,Rainy,Moderate,Carrier-8,Low,0,0
+ORD-10292,2023-09-16,2023-10-13,2023-10-13,Miami,Sydney,Sea,10420,490.53,Clear,Moderate,Carrier-8,Low,0,0
+ORD-10293,2023-12-14,2023-12-15,2023-12-15,Miami,Toronto,Air,6568,4375.37,Snowy,Low,Carrier-7,Normal,0,0
+ORD-10294,2023-02-12,2023-02-23,2023-02-27,Phoenix,Toronto,Rail,4723,953.21,Rainy,High,Carrier-1,Low,4,1
+ORD-10295,2023-11-30,2023-12-04,2023-12-11,Phoenix,Singapore,Air,14507,2685.16,Stormy,High,Carrier-6,High,7,1
+ORD-10296,2023-10-23,2023-10-30,2023-11-04,Seattle,Toronto,Rail,12555,698.96,Foggy,Severe,Carrier-2,Normal,5,1
+ORD-10297,2023-11-11,2023-11-24,2023-11-24,New York,Sydney,Rail,6875,4823.21,Stormy,High,Carrier-1,Low,0,0
+ORD-10298,2023-11-08,2023-12-22,2023-12-24,New York,Toronto,Sea,7064,3073.69,Clear,High,Carrier-5,Low,2,1
+ORD-10299,2023-09-19,2023-10-18,2023-10-28,Houston,Sydney,Sea,11543,189.95,Snowy,High,Carrier-4,Low,10,1
+ORD-10300,2023-01-08,2023-01-31,2023-02-09,Los Angeles,Tokyo,Sea,9504,1429.62,Stormy,Severe,Carrier-6,High,9,1
+ORD-10301,2023-09-17,2023-09-23,2023-09-30,Los Angeles,Tokyo,Road,8743,1478.32,Stormy,Low,Carrier-2,High,7,1
+ORD-10302,2023-08-23,2023-09-01,2023-09-01,Boston,London,Road,8396,590.18,Stormy,Moderate,Carrier-2,Critical,0,0
+ORD-10303,2023-05-15,2023-06-24,2023-06-24,Houston,Singapore,Sea,2023,2000.66,Foggy,Low,Carrier-6,Low,0,0
+ORD-10304,2023-09-13,2023-10-08,2023-10-12,Houston,Dubai,Sea,12549,1217.86,Snowy,High,Carrier-5,Normal,4,1
+ORD-10305,2023-03-03,2023-04-13,2023-04-13,Los Angeles,Mumbai,Sea,10556,43.05,Foggy,Moderate,Carrier-1,Critical,0,0
+ORD-10306,2023-05-24,2023-06-03,2023-06-12,Miami,Dubai,Road,12790,2887.56,Foggy,Severe,Carrier-1,Critical,9,1
+ORD-10307,2023-12-24,2024-01-04,2024-01-04,Boston,Frankfurt,Rail,11792,52.01,Rainy,Severe,Carrier-4,Critical,0,0
+ORD-10308,2023-11-10,2023-11-13,2023-11-21,Seattle,Frankfurt,Air,3513,2498.86,Snowy,High,Carrier-4,Critical,8,1
+ORD-10309,2023-10-22,2023-10-31,2023-10-31,Houston,Tokyo,Road,12309,1357.05,Stormy,Moderate,Carrier-4,Critical,0,0
+ORD-10310,2023-03-10,2023-03-22,2023-03-22,Seattle,Mumbai,Rail,5415,1262.36,Clear,Moderate,Carrier-1,Critical,0,0
+ORD-10311,2023-05-14,2023-05-16,2023-05-22,Seattle,Frankfurt,Air,9680,2791.88,Stormy,Low,Carrier-5,High,6,1
+ORD-10312,2023-11-29,2023-12-03,2023-12-03,Chicago,Singapore,Air,6318,1632.2,Snowy,Moderate,Carrier-8,Critical,0,0
+ORD-10313,2023-06-22,2023-06-26,2023-06-26,Miami,Toronto,Air,14408,4536.29,Rainy,Moderate,Carrier-2,Normal,0,0
+ORD-10314,2023-07-22,2023-07-30,2023-07-30,Phoenix,Mumbai,Road,13295,4315.4,Foggy,High,Carrier-6,Critical,0,0
+ORD-10315,2023-12-25,2024-01-01,2024-01-01,Los Angeles,Dubai,Rail,3234,1991.26,Rainy,High,Carrier-2,Low,0,0
+ORD-10316,2023-03-21,2023-04-01,2023-04-11,Los Angeles,Toronto,Rail,5568,1154.49,Snowy,Low,Carrier-5,Critical,10,1
+ORD-10317,2023-06-16,2023-07-17,2023-07-17,Boston,Mumbai,Sea,14768,2707.51,Clear,High,Carrier-5,Critical,0,0
+ORD-10318,2023-06-08,2023-06-28,2023-07-07,Seattle,Mumbai,Sea,9341,1143.37,Snowy,Severe,Carrier-2,Critical,9,1
+ORD-10319,2023-06-26,2023-07-03,2023-07-06,Phoenix,Mumbai,Road,9267,51.5,Foggy,Low,Carrier-8,Critical,3,1
+ORD-10320,2023-10-08,2023-10-17,2023-10-17,Seattle,Dubai,Road,7245,4411.99,Snowy,Moderate,Carrier-7,Critical,0,0
+ORD-10321,2023-09-22,2023-10-29,2023-11-02,Phoenix,Singapore,Sea,11124,3717.21,Rainy,High,Carrier-5,Critical,4,1
+ORD-10322,2023-05-20,2023-06-09,2023-06-09,Boston,Dubai,Sea,5753,106.78,Clear,Severe,Carrier-1,Low,0,0
+ORD-10323,2023-01-08,2023-02-01,2023-02-04,Boston,Dubai,Sea,6101,2107.01,Stormy,Low,Carrier-8,High,3,1
+ORD-10324,2023-02-06,2023-02-13,2023-02-13,Boston,Sydney,Rail,3648,4479.54,Clear,High,Carrier-5,Critical,0,0
+ORD-10325,2023-01-18,2023-01-19,2023-01-19,Houston,Mumbai,Air,12547,3857.27,Stormy,Moderate,Carrier-4,Critical,0,0
+ORD-10326,2023-11-23,2023-11-30,2023-11-30,Phoenix,Dubai,Rail,6405,4438.72,Clear,Low,Carrier-4,Low,0,0
+ORD-10327,2023-01-05,2023-01-30,2023-02-03,New York,Mumbai,Sea,11778,2985.1,Foggy,Low,Carrier-6,Low,4,1
+ORD-10328,2023-11-17,2023-12-17,2023-12-17,New York,London,Sea,6324,3226.43,Snowy,High,Carrier-2,Normal,0,0
+ORD-10329,2023-07-03,2023-07-15,2023-07-15,Chicago,Singapore,Rail,1146,2431.66,Rainy,Low,Carrier-8,High,0,0
+ORD-10330,2023-05-21,2023-06-03,2023-06-03,Chicago,Tokyo,Rail,9202,783.58,Foggy,High,Carrier-5,High,0,0
+ORD-10331,2023-05-03,2023-05-12,2023-05-12,Seattle,Tokyo,Road,11285,4836.14,Clear,High,Carrier-7,Normal,0,0
+ORD-10332,2023-12-04,2023-12-14,2023-12-23,Los Angeles,London,Rail,14183,4689.62,Stormy,High,Carrier-3,Low,9,1
+ORD-10333,2023-09-27,2023-10-27,2023-10-27,Phoenix,London,Sea,6502,1111.41,Clear,Severe,Carrier-2,Low,0,0
+ORD-10334,2023-08-01,2023-09-14,2023-09-14,Seattle,London,Sea,13994,3088.5,Clear,High,Carrier-1,Low,0,0
+ORD-10335,2023-09-30,2023-10-06,2023-10-06,Miami,Dubai,Road,3664,2635.7,Clear,Low,Carrier-4,Normal,0,0
+ORD-10336,2023-03-27,2023-04-11,2023-04-11,Chicago,Toronto,Rail,8768,1694.19,Stormy,Severe,Carrier-3,Critical,0,0
+ORD-10337,2023-06-15,2023-06-23,2023-06-23,Houston,Dubai,Road,6645,3830.88,Stormy,Severe,Carrier-5,High,0,0
+ORD-10338,2023-09-23,2023-09-28,2023-09-28,Chicago,Singapore,Rail,607,1508.67,Clear,High,Carrier-4,Normal,0,0
+ORD-10339,2023-07-02,2023-07-09,2023-07-17,Chicago,Sydney,Road,4841,1841.74,Snowy,Moderate,Carrier-4,Normal,8,1
+ORD-10340,2023-09-05,2023-09-14,2023-09-14,Chicago,Mumbai,Road,14028,4496.13,Rainy,Low,Carrier-2,High,0,0
+ORD-10341,2023-08-11,2023-08-16,2023-08-16,Miami,Tokyo,Air,14750,3854.25,Foggy,High,Carrier-1,Critical,0,0
+ORD-10342,2023-03-20,2023-03-23,2023-03-27,New York,Toronto,Air,7800,3766.67,Snowy,Moderate,Carrier-2,Normal,4,1
+ORD-10343,2023-01-26,2023-02-02,2023-02-12,Miami,Singapore,Rail,1893,1998.65,Rainy,High,Carrier-7,Normal,10,1
+ORD-10344,2023-05-07,2023-06-08,2023-06-17,Houston,Tokyo,Sea,4862,3886.09,Stormy,Moderate,Carrier-6,Low,9,1
+ORD-10345,2023-06-06,2023-06-10,2023-06-11,Chicago,Frankfurt,Air,10596,4109.7,Rainy,High,Carrier-8,Normal,1,1
+ORD-10346,2023-02-13,2023-02-21,2023-02-21,Los Angeles,London,Rail,4482,4745.22,Foggy,Moderate,Carrier-3,High,0,0
+ORD-10347,2023-10-03,2023-10-06,2023-10-10,Houston,Dubai,Air,9452,2621.1,Stormy,Severe,Carrier-5,Critical,4,1
+ORD-10348,2023-05-19,2023-06-15,2023-06-25,New York,Mumbai,Sea,11227,4726.43,Rainy,Low,Carrier-2,Critical,10,1
+ORD-10349,2023-09-18,2023-09-22,2023-09-29,Los Angeles,Frankfurt,Road,8440,4335.2,Foggy,Severe,Carrier-2,Normal,7,1
+ORD-10350,2023-06-06,2023-07-21,2023-07-30,Seattle,Mumbai,Sea,6945,3724.51,Clear,Low,Carrier-1,High,9,1
+ORD-10351,2023-11-17,2023-11-24,2023-11-24,Phoenix,Toronto,Road,13850,4951.9,Snowy,High,Carrier-5,Normal,0,0
+ORD-10352,2023-09-24,2023-11-06,2023-11-06,Houston,Toronto,Sea,4438,2868.76,Rainy,Low,Carrier-7,High,0,0
+ORD-10353,2023-06-08,2023-06-13,2023-06-13,Chicago,Toronto,Road,13116,734.31,Rainy,Moderate,Carrier-3,High,0,0
+ORD-10354,2023-06-13,2023-06-18,2023-06-18,Miami,Toronto,Air,5470,2220.59,Foggy,Moderate,Carrier-5,Normal,0,0
+ORD-10355,2023-04-29,2023-05-18,2023-05-28,Houston,Dubai,Sea,11761,140.16,Snowy,High,Carrier-2,Critical,10,1
+ORD-10356,2023-09-09,2023-10-21,2023-10-21,Boston,Sydney,Sea,3183,974.37,Foggy,Moderate,Carrier-1,Critical,0,0
+ORD-10357,2023-11-12,2023-11-15,2023-11-23,Boston,Frankfurt,Air,14701,2293.15,Rainy,Moderate,Carrier-4,Critical,8,1
+ORD-10358,2023-08-20,2023-08-30,2023-08-30,Boston,London,Rail,14881,4979.22,Stormy,Low,Carrier-7,Low,0,0
+ORD-10359,2023-05-27,2023-06-04,2023-06-09,Boston,Sydney,Rail,7421,1479.15,Foggy,Severe,Carrier-1,Normal,5,1
+ORD-10360,2023-08-19,2023-08-26,2023-09-01,New York,Sydney,Rail,7933,2955.67,Snowy,Moderate,Carrier-4,Critical,6,1
+ORD-10361,2023-11-21,2023-11-24,2023-11-24,Seattle,Tokyo,Air,9082,3539.32,Clear,Low,Carrier-3,Critical,0,0
+ORD-10362,2023-04-02,2023-04-12,2023-04-15,New York,Toronto,Rail,5547,1554.5,Snowy,Moderate,Carrier-8,High,3,1
+ORD-10363,2023-09-13,2023-10-26,2023-11-03,New York,Mumbai,Sea,4397,1092.2,Clear,High,Carrier-8,Critical,8,1
+ORD-10364,2023-04-17,2023-04-25,2023-05-04,New York,Sydney,Rail,2929,284.77,Snowy,High,Carrier-6,Low,9,1
+ORD-10365,2023-03-24,2023-04-29,2023-05-02,Phoenix,Sydney,Sea,7960,3749.18,Clear,Low,Carrier-6,Low,3,1
+ORD-10366,2023-02-03,2023-02-06,2023-02-06,Phoenix,Mumbai,Air,2704,618.9,Clear,Severe,Carrier-5,High,0,0
+ORD-10367,2023-11-19,2023-12-03,2023-12-03,Los Angeles,Mumbai,Rail,12363,3446.38,Clear,Low,Carrier-5,Critical,0,0
+ORD-10368,2023-09-10,2023-09-18,2023-09-26,Chicago,Dubai,Road,12109,1459.54,Snowy,Severe,Carrier-4,Low,8,1
+ORD-10369,2023-06-29,2023-06-30,2023-07-06,Houston,London,Air,10995,1013.92,Snowy,Severe,Carrier-5,High,6,1
+ORD-10370,2023-11-12,2023-11-15,2023-11-25,New York,Sydney,Air,3678,1659.27,Clear,High,Carrier-6,Critical,10,1
+ORD-10371,2023-10-02,2023-10-14,2023-10-14,Seattle,Mumbai,Rail,13344,4072.69,Rainy,Severe,Carrier-1,High,0,0
+ORD-10372,2023-07-01,2023-07-04,2023-07-04,Los Angeles,Sydney,Road,5095,4205.29,Snowy,High,Carrier-6,Critical,0,0
+ORD-10373,2023-06-07,2023-07-11,2023-07-11,Seattle,London,Sea,4948,2075.21,Snowy,Low,Carrier-8,Normal,0,0
+ORD-10374,2023-01-20,2023-01-27,2023-02-02,Houston,Tokyo,Road,7770,2534.91,Snowy,High,Carrier-8,Normal,6,1
+ORD-10375,2023-09-22,2023-11-05,2023-11-07,Chicago,Dubai,Sea,12371,192.4,Foggy,High,Carrier-7,Low,2,1
+ORD-10376,2023-02-22,2023-02-25,2023-02-26,Phoenix,London,Air,9962,3794.88,Snowy,Low,Carrier-4,High,1,1
+ORD-10377,2023-03-18,2023-04-11,2023-04-16,Chicago,Singapore,Sea,2375,86.13,Foggy,Severe,Carrier-2,Normal,5,1
+ORD-10378,2023-11-10,2023-11-17,2023-11-22,Seattle,Mumbai,Road,1331,659.07,Foggy,Moderate,Carrier-8,Low,5,1
+ORD-10379,2023-10-31,2023-11-04,2023-11-04,Boston,Frankfurt,Air,5619,1668.34,Stormy,Moderate,Carrier-4,Low,0,0
+ORD-10380,2023-08-29,2023-09-10,2023-09-18,Houston,Dubai,Rail,2854,4306.87,Clear,Severe,Carrier-5,High,8,1
+ORD-10381,2023-02-27,2023-03-09,2023-03-17,Seattle,Mumbai,Rail,8056,4230.37,Stormy,Severe,Carrier-5,High,8,1
+ORD-10382,2023-09-30,2023-10-18,2023-10-18,Boston,Toronto,Sea,10175,2073.08,Foggy,Low,Carrier-4,Normal,0,0
+ORD-10383,2023-08-11,2023-08-19,2023-08-19,Seattle,Dubai,Rail,3335,3316.44,Snowy,Severe,Carrier-2,Critical,0,0
+ORD-10384,2023-04-01,2023-04-06,2023-04-06,Phoenix,Toronto,Air,1640,2995.31,Snowy,Low,Carrier-7,High,0,0
+ORD-10385,2023-12-05,2023-12-12,2023-12-12,Chicago,Mumbai,Rail,9204,1464.6,Snowy,Low,Carrier-8,Normal,0,0
+ORD-10386,2023-11-10,2023-12-04,2023-12-04,Miami,Sydney,Sea,14467,1477.98,Foggy,Low,Carrier-6,Low,0,0
+ORD-10387,2023-07-21,2023-07-26,2023-08-05,Seattle,Toronto,Air,7152,1914.01,Foggy,Low,Carrier-4,Normal,10,1
+ORD-10388,2023-03-10,2023-03-20,2023-03-23,New York,Tokyo,Rail,11123,88.38,Stormy,Moderate,Carrier-8,Critical,3,1
+ORD-10389,2023-09-18,2023-10-07,2023-10-15,Miami,Mumbai,Sea,6803,1782.98,Snowy,Severe,Carrier-3,Critical,8,1
+ORD-10390,2023-10-23,2023-10-28,2023-10-28,Seattle,London,Air,1120,2845.07,Foggy,Severe,Carrier-6,Low,0,0
+ORD-10391,2023-11-09,2023-11-21,2023-11-21,Los Angeles,Dubai,Rail,8240,3157.01,Snowy,Low,Carrier-2,High,0,0
+ORD-10392,2023-08-04,2023-08-07,2023-08-13,Seattle,Singapore,Air,5238,845.87,Stormy,Severe,Carrier-5,High,6,1
+ORD-10393,2023-11-16,2023-11-20,2023-11-20,New York,Singapore,Air,8442,421.73,Clear,High,Carrier-2,High,0,0
+ORD-10394,2023-11-06,2023-11-13,2023-11-13,Chicago,Sydney,Road,11299,2238.8,Foggy,Low,Carrier-3,High,0,0
+ORD-10395,2023-03-20,2023-04-09,2023-04-09,Boston,Toronto,Sea,13121,1922.0,Clear,Moderate,Carrier-8,Normal,0,0
+ORD-10396,2023-07-24,2023-08-31,2023-09-08,Boston,Singapore,Sea,8303,3733.29,Foggy,Low,Carrier-4,Critical,8,1
+ORD-10397,2023-07-15,2023-07-28,2023-08-05,Seattle,London,Rail,2095,4589.38,Stormy,Low,Carrier-6,Critical,8,1
+ORD-10398,2023-12-11,2023-12-18,2023-12-22,Houston,Frankfurt,Road,11603,3454.49,Foggy,Severe,Carrier-3,High,4,1
+ORD-10399,2023-12-17,2023-12-18,2023-12-18,Boston,Frankfurt,Air,4094,3629.0,Stormy,Low,Carrier-5,Normal,0,0
+ORD-10400,2023-11-23,2023-11-24,2023-11-24,Los Angeles,Tokyo,Air,1915,4283.64,Snowy,Moderate,Carrier-3,Critical,0,0
+ORD-10401,2023-11-24,2023-12-31,2024-01-02,Boston,Singapore,Sea,13105,2140.65,Foggy,Severe,Carrier-6,High,2,1
+ORD-10402,2023-05-13,2023-06-05,2023-06-05,Phoenix,Sydney,Sea,7718,356.3,Stormy,High,Carrier-4,Critical,0,0
+ORD-10403,2023-08-15,2023-09-02,2023-09-04,Phoenix,Tokyo,Sea,1071,373.87,Stormy,Moderate,Carrier-5,Critical,2,1
+ORD-10404,2023-07-20,2023-07-24,2023-07-30,New York,Mumbai,Air,8333,2185.93,Stormy,High,Carrier-2,Normal,6,1
+ORD-10405,2023-07-25,2023-07-29,2023-08-03,New York,Tokyo,Air,6485,2677.79,Snowy,High,Carrier-6,Low,5,1
+ORD-10406,2023-12-05,2023-12-12,2023-12-12,Houston,Singapore,Rail,11901,1956.62,Snowy,Low,Carrier-2,High,0,0
+ORD-10407,2023-05-03,2023-05-11,2023-05-21,Boston,Toronto,Rail,1532,3965.77,Rainy,Low,Carrier-5,Critical,10,1
+ORD-10408,2023-04-19,2023-04-24,2023-04-24,Boston,Sydney,Rail,12641,2900.94,Foggy,Low,Carrier-2,Low,0,0
+ORD-10409,2023-01-08,2023-02-12,2023-02-15,Chicago,London,Sea,5535,4105.49,Snowy,Low,Carrier-2,Critical,3,1
+ORD-10410,2023-08-07,2023-08-24,2023-08-28,Seattle,Toronto,Sea,5812,612.8,Stormy,Moderate,Carrier-3,High,4,1
+ORD-10411,2023-03-28,2023-04-30,2023-05-07,Seattle,Sydney,Sea,7687,1225.79,Clear,Low,Carrier-1,Normal,7,1
+ORD-10412,2023-02-15,2023-02-20,2023-02-23,Phoenix,Toronto,Air,11862,4038.98,Stormy,Low,Carrier-8,Normal,3,1
+ORD-10413,2023-11-09,2023-12-14,2023-12-17,New York,Sydney,Sea,12250,2504.44,Stormy,Severe,Carrier-2,High,3,1
+ORD-10414,2023-10-04,2023-10-10,2023-10-10,Houston,Mumbai,Road,13121,3136.06,Clear,Low,Carrier-4,High,0,0
+ORD-10415,2023-01-28,2023-01-30,2023-01-31,Seattle,Singapore,Air,3933,2179.01,Stormy,Severe,Carrier-6,Critical,1,1
+ORD-10416,2023-09-06,2023-09-07,2023-09-07,Los Angeles,Tokyo,Air,4355,3609.8,Rainy,Moderate,Carrier-6,Critical,0,0
+ORD-10417,2023-04-13,2023-05-05,2023-05-12,Miami,Dubai,Sea,1704,2360.24,Rainy,Low,Carrier-8,Low,7,1
+ORD-10418,2023-11-20,2023-11-27,2023-12-01,Seattle,Singapore,Rail,3813,1686.1,Stormy,High,Carrier-1,Low,4,1
+ORD-10419,2023-04-23,2023-05-03,2023-05-03,Phoenix,Sydney,Road,13435,3974.88,Stormy,Moderate,Carrier-3,Normal,0,0
+ORD-10420,2023-05-23,2023-05-27,2023-05-27,New York,Toronto,Air,12561,4364.27,Snowy,Severe,Carrier-4,High,0,0
+ORD-10421,2023-01-21,2023-02-04,2023-02-04,Boston,London,Rail,7474,2660.3,Clear,Severe,Carrier-8,Low,0,0
+ORD-10422,2023-03-09,2023-03-22,2023-03-22,Seattle,Singapore,Rail,4416,3241.72,Clear,Severe,Carrier-2,Low,0,0
+ORD-10423,2023-08-26,2023-09-09,2023-09-09,Chicago,Toronto,Rail,3530,3951.39,Snowy,Low,Carrier-6,Critical,0,0
+ORD-10424,2023-05-19,2023-05-20,2023-05-20,Houston,Tokyo,Air,10665,4405.43,Clear,High,Carrier-1,High,0,0
+ORD-10425,2023-11-28,2023-11-29,2023-12-02,Los Angeles,Dubai,Air,2767,4906.45,Snowy,Low,Carrier-4,Low,3,1
+ORD-10426,2023-09-15,2023-09-23,2023-09-23,Miami,Singapore,Rail,1392,326.21,Foggy,High,Carrier-6,Critical,0,0
+ORD-10427,2023-12-11,2023-12-23,2023-12-29,Los Angeles,Dubai,Rail,14983,2294.79,Snowy,High,Carrier-2,Critical,6,1
+ORD-10428,2023-09-12,2023-10-27,2023-10-30,Chicago,Dubai,Sea,9030,4761.0,Rainy,High,Carrier-1,High,3,1
+ORD-10429,2023-05-30,2023-06-11,2023-06-12,Houston,Tokyo,Rail,861,4360.25,Foggy,Severe,Carrier-4,High,1,1
+ORD-10430,2023-03-09,2023-03-21,2023-03-31,Phoenix,Sydney,Rail,13431,1307.44,Snowy,Severe,Carrier-8,High,10,1
+ORD-10431,2023-03-24,2023-04-01,2023-04-01,Phoenix,Sydney,Road,3373,4198.27,Stormy,Moderate,Carrier-3,Normal,0,0
+ORD-10432,2023-04-16,2023-05-02,2023-05-05,New York,Frankfurt,Sea,6133,748.24,Rainy,Severe,Carrier-8,Normal,3,1
+ORD-10433,2023-06-13,2023-06-16,2023-06-16,Chicago,London,Road,12599,2735.27,Stormy,Moderate,Carrier-6,High,0,0
+ORD-10434,2023-09-03,2023-09-17,2023-09-17,New York,Sydney,Rail,11608,2759.29,Stormy,High,Carrier-5,Low,0,0
+ORD-10435,2023-11-25,2023-12-07,2023-12-17,Houston,Dubai,Rail,13300,4678.97,Foggy,Low,Carrier-5,Normal,10,1
+ORD-10436,2023-11-05,2023-11-06,2023-11-12,New York,Frankfurt,Air,7013,748.25,Clear,Severe,Carrier-7,High,6,1
+ORD-10437,2023-10-15,2023-10-25,2023-10-25,Los Angeles,Dubai,Rail,12425,4440.15,Foggy,High,Carrier-7,Critical,0,0
+ORD-10438,2023-09-01,2023-09-10,2023-09-15,Seattle,Tokyo,Road,10177,3783.01,Rainy,Low,Carrier-2,Low,5,1
+ORD-10439,2023-05-29,2023-06-11,2023-06-18,Boston,London,Rail,13980,4132.98,Stormy,Moderate,Carrier-5,Critical,7,1
+ORD-10440,2023-11-22,2023-11-29,2023-11-29,Boston,Tokyo,Rail,11212,3332.91,Foggy,High,Carrier-5,Critical,0,0
+ORD-10441,2023-02-04,2023-03-20,2023-03-20,Seattle,Mumbai,Sea,9766,2185.98,Clear,High,Carrier-5,Critical,0,0
+ORD-10442,2023-12-21,2023-12-24,2024-01-01,Chicago,Frankfurt,Air,3175,273.91,Rainy,Low,Carrier-6,Critical,8,1
+ORD-10443,2023-04-04,2023-04-11,2023-04-11,Los Angeles,Sydney,Road,9408,1619.81,Clear,Moderate,Carrier-6,High,0,0
+ORD-10444,2023-07-10,2023-07-18,2023-07-18,Boston,Toronto,Road,6075,4605.33,Clear,Moderate,Carrier-3,Low,0,0
+ORD-10445,2023-03-01,2023-04-01,2023-04-03,Chicago,London,Sea,8356,1747.57,Snowy,Low,Carrier-6,Normal,2,1
+ORD-10446,2023-03-02,2023-03-09,2023-03-09,Houston,Sydney,Rail,14538,3474.28,Foggy,Low,Carrier-4,High,0,0
+ORD-10447,2023-08-09,2023-08-28,2023-09-05,New York,Dubai,Sea,2266,173.64,Clear,Low,Carrier-1,Critical,8,1
+ORD-10448,2023-11-05,2023-11-08,2023-11-08,Houston,Dubai,Air,3527,3356.3,Clear,Low,Carrier-1,Low,0,0
+ORD-10449,2023-02-04,2023-03-21,2023-03-21,Los Angeles,London,Sea,9164,1092.82,Rainy,Moderate,Carrier-4,High,0,0
+ORD-10450,2023-04-05,2023-04-20,2023-04-30,Boston,Tokyo,Sea,3463,4175.36,Snowy,Severe,Carrier-7,Critical,10,1
+ORD-10451,2023-09-24,2023-10-16,2023-10-16,Chicago,Mumbai,Sea,12989,1812.64,Foggy,Low,Carrier-5,Low,0,0
+ORD-10452,2023-06-09,2023-06-12,2023-06-12,Boston,Dubai,Air,9575,2042.34,Foggy,Severe,Carrier-7,Normal,0,0
+ORD-10453,2023-07-22,2023-07-26,2023-07-26,Boston,Tokyo,Air,2453,725.4,Clear,Severe,Carrier-7,Low,0,0
+ORD-10454,2023-09-13,2023-10-09,2023-10-16,Phoenix,Singapore,Sea,12891,3949.57,Rainy,Severe,Carrier-7,High,7,1
+ORD-10455,2023-02-25,2023-03-09,2023-03-17,Los Angeles,Singapore,Rail,8517,2491.4,Snowy,High,Carrier-3,Low,8,1
+ORD-10456,2023-12-14,2023-12-15,2023-12-15,Seattle,Sydney,Air,5460,3113.61,Clear,Moderate,Carrier-2,Low,0,0
+ORD-10457,2023-06-25,2023-07-10,2023-07-19,New York,London,Rail,7551,4401.83,Stormy,Severe,Carrier-2,Critical,9,1
+ORD-10458,2023-12-04,2023-12-16,2023-12-25,Phoenix,Sydney,Rail,8552,2159.1,Stormy,Low,Carrier-5,Critical,9,1
+ORD-10459,2023-09-17,2023-10-02,2023-10-05,New York,Toronto,Rail,4815,2478.51,Snowy,Severe,Carrier-7,High,3,1
+ORD-10460,2023-06-28,2023-07-01,2023-07-01,New York,Frankfurt,Road,6735,495.78,Clear,Moderate,Carrier-6,High,0,0
+ORD-10461,2023-12-19,2023-12-27,2023-12-27,Los Angeles,Singapore,Rail,2375,1694.6,Rainy,High,Carrier-1,High,0,0
+ORD-10462,2023-10-29,2023-11-02,2023-11-10,New York,Frankfurt,Air,6688,2856.06,Snowy,Severe,Carrier-6,Low,8,1
+ORD-10463,2023-07-06,2023-07-16,2023-07-21,Miami,Dubai,Rail,8642,3180.87,Stormy,High,Carrier-2,Normal,5,1
+ORD-10464,2023-02-17,2023-02-24,2023-02-24,Los Angeles,Frankfurt,Road,4978,345.68,Stormy,Moderate,Carrier-8,Critical,0,0
+ORD-10465,2023-06-10,2023-07-20,2023-07-29,Houston,Toronto,Sea,7091,1263.81,Foggy,High,Carrier-8,Normal,9,1
+ORD-10466,2023-08-28,2023-09-02,2023-09-02,Phoenix,Toronto,Air,9775,3635.81,Stormy,Moderate,Carrier-1,Normal,0,0
+ORD-10467,2023-11-21,2023-11-27,2023-11-29,Houston,Toronto,Road,4873,4120.32,Foggy,Severe,Carrier-3,High,2,1
+ORD-10468,2023-08-26,2023-09-17,2023-09-22,Boston,Toronto,Sea,7414,3238.14,Rainy,Low,Carrier-1,Normal,5,1
+ORD-10469,2023-01-22,2023-02-10,2023-02-10,Boston,London,Sea,1406,4299.32,Foggy,Moderate,Carrier-2,High,0,0
+ORD-10470,2023-03-13,2023-03-22,2023-03-22,Houston,Tokyo,Road,9854,3675.06,Clear,Severe,Carrier-2,High,0,0
+ORD-10471,2023-05-01,2023-05-11,2023-05-11,Miami,Dubai,Rail,2863,543.0,Foggy,Severe,Carrier-4,High,0,0
+ORD-10472,2023-02-27,2023-03-11,2023-03-11,Seattle,Toronto,Rail,8280,3416.86,Snowy,High,Carrier-5,Normal,0,0
+ORD-10473,2023-12-06,2023-12-14,2023-12-14,New York,Dubai,Road,4644,2768.11,Clear,Low,Carrier-5,High,0,0
+ORD-10474,2023-07-21,2023-07-26,2023-07-26,Phoenix,Singapore,Air,1978,4682.25,Stormy,Low,Carrier-4,High,0,0
+ORD-10475,2023-05-21,2023-07-04,2023-07-04,Los Angeles,Mumbai,Sea,8218,3687.34,Foggy,Severe,Carrier-6,Critical,0,0
+ORD-10476,2023-10-08,2023-10-10,2023-10-10,Seattle,Mumbai,Air,11890,146.48,Clear,High,Carrier-1,Normal,0,0
+ORD-10477,2023-02-26,2023-03-06,2023-03-06,Chicago,Dubai,Rail,8960,3570.68,Foggy,High,Carrier-3,Critical,0,0
+ORD-10478,2023-04-12,2023-04-17,2023-04-17,Los Angeles,Toronto,Road,6522,917.63,Rainy,High,Carrier-7,Normal,0,0
+ORD-10479,2023-01-26,2023-01-27,2023-01-30,Miami,Toronto,Air,10336,1308.19,Stormy,Moderate,Carrier-2,High,3,1
+ORD-10480,2023-03-02,2023-03-20,2023-03-28,Houston,Dubai,Sea,3621,4730.8,Stormy,Severe,Carrier-5,High,8,1
+ORD-10481,2023-05-25,2023-06-02,2023-06-02,Houston,Toronto,Rail,3455,2048.54,Snowy,Moderate,Carrier-3,Low,0,0
+ORD-10482,2023-03-10,2023-03-20,2023-03-28,Seattle,Toronto,Road,11753,1068.97,Foggy,Severe,Carrier-7,Critical,8,1
+ORD-10483,2023-07-01,2023-07-04,2023-07-04,New York,London,Road,4655,2527.66,Foggy,Moderate,Carrier-7,High,0,0
+ORD-10484,2023-06-23,2023-07-07,2023-07-15,Boston,Sydney,Rail,1968,1593.41,Rainy,High,Carrier-7,Normal,8,1
+ORD-10485,2023-08-09,2023-08-12,2023-08-12,Phoenix,Singapore,Road,10542,4149.65,Stormy,High,Carrier-5,High,0,0
+ORD-10486,2023-01-28,2023-02-04,2023-02-07,Houston,Sydney,Rail,1087,2356.54,Snowy,Severe,Carrier-3,Critical,3,1
+ORD-10487,2023-10-15,2023-10-20,2023-10-20,Boston,Mumbai,Rail,8577,571.33,Stormy,High,Carrier-3,Low,0,0
+ORD-10488,2023-12-06,2023-12-13,2023-12-13,Houston,London,Road,9118,3836.57,Rainy,High,Carrier-3,Critical,0,0
+ORD-10489,2023-07-21,2023-07-23,2023-07-25,Seattle,Tokyo,Air,14213,1624.46,Clear,High,Carrier-1,Low,2,1
+ORD-10490,2023-12-02,2023-12-16,2023-12-16,Boston,Frankfurt,Rail,12485,4999.11,Clear,High,Carrier-3,Normal,0,0
+ORD-10491,2023-04-02,2023-04-05,2023-04-10,Houston,Toronto,Air,1961,112.36,Snowy,Severe,Carrier-4,Normal,5,1
+ORD-10492,2023-06-08,2023-06-14,2023-06-14,Chicago,Frankfurt,Rail,11403,489.6,Foggy,Severe,Carrier-6,Normal,0,0
+ORD-10493,2023-07-08,2023-07-20,2023-07-27,Chicago,Toronto,Rail,10833,2135.83,Foggy,Severe,Carrier-1,High,7,1
+ORD-10494,2023-02-10,2023-02-22,2023-03-01,Boston,Singapore,Rail,2934,4921.09,Snowy,Low,Carrier-5,Normal,7,1
+ORD-10495,2023-09-19,2023-10-02,2023-10-02,Miami,Toronto,Rail,2048,2328.64,Clear,Low,Carrier-5,High,0,0
+ORD-10496,2023-07-21,2023-07-24,2023-07-24,New York,Tokyo,Road,7319,4385.01,Stormy,Moderate,Carrier-5,High,0,0
+ORD-10497,2023-05-13,2023-05-23,2023-06-02,Los Angeles,Toronto,Rail,9255,99.4,Rainy,Moderate,Carrier-7,Low,10,1
+ORD-10498,2023-07-04,2023-07-06,2023-07-16,Miami,Singapore,Air,1935,634.2,Stormy,Severe,Carrier-1,Normal,10,1
+ORD-10499,2023-11-29,2023-11-30,2023-11-30,Houston,Toronto,Air,14296,3134.04,Rainy,Severe,Carrier-4,Low,0,0

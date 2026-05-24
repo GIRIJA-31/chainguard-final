@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Upload Data — ChainGuard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../css/dashboard.css"/>
+  <style>
+    .drop-zone { border:2px dashed var(--border2);border-radius:var(--radius);padding:60px 40px;text-align:center;cursor:pointer;transition:all 0.2s;position:relative; }
+    .drop-zone:hover,.drop-zone.drag-over { border-color:var(--accent);background:rgba(0,229,160,0.04); }
+    .drop-zone input[type=file] { position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%; }
+    .drop-icon { font-size:2.5rem;margin-bottom:12px; }
+    .drop-title { font-family:var(--font-disp);font-weight:700;font-size:1.1rem;margin-bottom:6px; }
+    .drop-sub { font-size:0.85rem;color:var(--muted); }
+    .file-selected { display:flex;align-items:center;gap:12px;padding:14px;background:rgba(0,229,160,0.07);border:1px solid rgba(0,229,160,0.2);border-radius:10px;margin-top:16px; }
+    .upload-progress { height:4px;background:var(--surface2);border-radius:2px;margin-top:20px;overflow:hidden;display:none; }
+    .upload-progress-fill { height:100%;width:0;background:var(--accent);transition:width 0.4s;border-radius:2px; }
+    .col-badge { display:inline-block;padding:3px 10px;background:var(--surface2);border:1px solid var(--border);border-radius:6px;font-size:0.78rem;margin:3px; }
+    .col-badge.req { border-color:rgba(0,229,160,0.3);color:var(--accent); }
+    .algo-opt { display:flex;align-items:center;gap:10px;padding:10px 12px;border:1.5px solid var(--border);border-radius:8px;cursor:pointer;margin-bottom:8px;transition:all 0.2s; }
+    .algo-opt.sel { border-color:var(--accent);background:rgba(0,229,160,0.06); }
+    .metrics-grid { display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px;margin-bottom:16px; }
+    .m-box { background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px;text-align:center; }
+    .m-lbl { font-size:0.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.07em;margin-bottom:6px; }
+    .m-val { font-family:var(--font-disp);font-size:1.8rem;font-weight:800; }
+    .modal-ov { display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:60;align-items:center;justify-content:center; }
+    .modal-ov.open { display:flex; }
+    .modal-box { background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:32px;max-width:500px;width:90%; }
+  </style>
+</head>
+<body>
+<div class="modal-ov" id="mModal">
+  <div class="modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:24px">
+      <h2 style="font-family:var(--font-disp);font-size:1.2rem;font-weight:800">Training Complete &#x1F389;</h2>
+      <button onclick="closeMod()" style="background:var(--surface2);border:1px solid var(--border);color:var(--text2);width:32px;height:32px;border-radius:50%;cursor:pointer">&#x2715;</button>
+    </div>
+    <div id="mContent"></div>
+  </div>
+</div>
+<script src="../js/api.js"></script>
+<script src="../js/shell.js"></script>
+<script src="../js/upload.js"></script>
+</body>
+</html>

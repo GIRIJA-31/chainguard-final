@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Model Info — ChainGuard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../css/dashboard.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<script src="../js/api.js"></script>
+<script src="../js/shell.js"></script>
+<script>
+buildShell('model', 'Model Information');
+
+Chart.defaults.color = '#6b7a99';
+Chart.defaults.borderColor = 'rgba(255,255,255,0.06)';
+Chart.defaults.font.family = 'DM Sans';
+
+const body = document.getElementById('page-body');
+
+// Demo model data
+const DEMO_META = {
+  algorithm: 'random_forest',
+  accuracy: 72.4, precision: 74.1, recall: 70.8, f1_score: 72.4,
+  training_samples: 400, test_samples: 100,
+  trained_at: new Date().toISOString(),
+  rows: 500,
+  confusion_matrix: [[48, 12], [15, 25]],
+  feature_importance: {
+    'weather_risk': 0.162,
+    'composite_risk': 0.148,
+    'traffic_risk': 0.137,
+    'distance_km': 0.112,
+    'transport_mode_enc': 0.098,
+    'weight_kg': 0.079,
+    'expected_transit_days': 0.072,
+    'weather_conditions_enc': 0.065,
+    'traffic_conditions_enc': 0.061,
+    'distance_bucket': 0.049,
+  }
+};
+
+body.innerHTML = `
+  <!-- Header metrics -->
+  <div class="stats-grid" id="model-stats">
+    <div class="page-loader" style="grid-column:span 4"><div class="spinner"></div> Loading model info…</div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:24px">
+    <!-- Feature Importance -->
+    <div class="card">
+      <div class="card-title"><span class="dot"></span>Feature Importance</div>
+      <div id="feature-chart" style="height:260px"><canvas id="chart-features"></canvas></div>
+    </div>
+
+    <!-- Confusion Matrix -->
+    <div class="card">
+      <div class="card-title"><span class="dot"></span>Confusion Matrix</div>
+      <div id="confusion-wrap" style="display:flex;align-items:center;justify-content:center;height:260px"></div>
+    </div>
+  </div>
+
+  <!-- Model metadata -->
+  <div class="card" id="meta-card">
+    <div class="card-title"><span class="dot"></span>Training Details</div>
+    <div id="meta-content"><div class="page-loader"><div class="spinner"></div></div></div>
+  </div>
+
+  <!-- Algorithm guide -->
+  <div class="card" style="margin-top:20px">
+    <div class="card-title"><span class="dot"></span>Algorithm Reference</div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:4px">
+      ${[
+        ['🌲','Random Forest','An ensemble of decision trees trained on random data subsets. Robust against overfitting and excellent for mixed feature types. Best default choice.'],
+        ['📉','Logistic Regression','Linear probabilistic classifier. Highly interpretable, fast, and works well when feature relationships are relatively linear. Good baseline.'],
+        ['⚡','XGBoost','Gradient boosting framework using sequential tree corrections. Typically achieves highest accuracy but requires tuning. Best for large datasets.']
+      ].map(([icon, name, desc]) => `
+        <div style="padding:18px;background:var(--bg);border:1px solid var(--border);border-radius:10px">
+          <div style="font-size:1.5rem;margin-bottom:8px">${icon}</div>
+          <div style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:6px">${name}</div>
+          <div style="font-size:0.82rem;color:var(--muted);line-height:1.5">${desc}</div>
+        </div>
+      `).join('')}
+    </div>
+  </div>
+`;
+
+loadModelInfo();
+
+async function loadModelInfo() {
+  let meta = null;
+  if (CG.isDemoMode()) {
+    meta = DEMO_META;
+  } else {
+    try {
+      const d = await apiRequest('/predictions/model-info');
+      meta = d.meta;
+    } catch { meta = DEMO_META; }
+  }
+
+  if (!meta) {
+    document.getElementById('model-stats').innerHTML = `
+      <div style="grid-column:span 4" class="empty-state">
+        <div class="empty-icon">🤖</div>
+        <h3>No Model Trained Yet</h3>
+        <p>Go to <a href="upload.html" style="color:var(--accent)">Upload Data</a> to train your first model.</p>
+      </div>
+    `;
+    return;
+  }
+
+  // Stats
+  document.getElementById('model-stats').innerHTML = `
+    <div class="stat-card green"><div class="stat-label">Accuracy</div><div class="stat-value green">${meta.accuracy}%</div><div class="stat-sub">Overall correctness</div></div>
+    <div class="stat-card blue"><div class="stat-label">Precision</div><div class="stat-value blue">${meta.precision}%</div><div class="stat-sub">True delay accuracy</div></div>
+    <div class="stat-card amber"><div class="stat-label">Recall</div><div class="stat-value amber">${meta.recall}%</div><div class="stat-sub">Delay detection rate</div></div>
+    <div class="stat-card green"><div class="stat-label">F1 Score</div><div class="stat-value green">${meta.f1_score}%</div><div class="stat-sub">Balanced metric</div></div>
+  `;
+
+  // Feature Importance chart
+  if (meta.feature_importance) {
+    const entries = Object.entries(meta.feature_importance).sort((a,b) => b[1]-a[1]).slice(0,10);
+    const labels = entries.map(([k]) => k.replace(/_enc$/,'').replace(/_/g,' '));
+    const vals   = entries.map(([,v]) => (v*100).toFixed(1));
+
+    new Chart(document.getElementById('chart-features'), {
+      type: 'bar',
+      data: {
+        labels,
+        datasets: [{
+          data: vals,
+          backgroundColor: entries.map((_,i) => `rgba(0,229,160,${0.9-i*0.07})`),
+          borderRadius: 4
+        }]
+      },
+      options: {
+        indexAxis: 'y', responsive:true, maintainAspectRatio:false,
+        plugins:{ legend:{ display:false } },
+        scales:{
+          x:{ grid:{color:'rgba(255,255,255,0.04)'}, ticks:{font:{size:10}}, title:{display:true,text:'Importance (%)'} },
+          y:{ grid:{ display:false }, ticks:{font:{size:10}} }
+        }
+      }
+    });
+  }
+
+  // Confusion Matrix
+  if (meta.confusion_matrix) {
+    const [[tn,fp],[fn,tp]] = meta.confusion_matrix;
+    const total = tn+fp+fn+tp;
+    document.getElementById('confusion-wrap').innerHTML = `
+      <div>
+        <div style="text-align:center;margin-bottom:16px;font-size:0.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.07em">Predicted →</div>
+        <div style="display:grid;grid-template-columns:auto 1fr 1fr;gap:4px;align-items:center">
+          <div style="grid-row:span 2;writing-mode:vertical-rl;text-align:center;font-size:0.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.07em;padding-right:8px">← Actual</div>
+          ${[
+            ['TN','On Time\n→ On Time', tn, 'var(--accent)', 'Correct non-delays'],
+            ['FP','On Time\n→ Delayed', fp, 'var(--danger)', 'False alarms'],
+            ['FN','Delayed\n→ On Time', fn, 'var(--danger)', 'Missed delays'],
+            ['TP','Delayed\n→ Delayed', tp, 'var(--accent2)', 'Correctly caught'],
+          ].map(([lbl, desc, val, color, hint]) => `
+            <div title="${hint}" style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px;text-align:center;cursor:default;transition:border-color 0.2s" onmouseenter="this.style.borderColor=\`${color}\`" onmouseleave="this.style.borderColor='rgba(255,255,255,0.07)'">
+              <div style="font-family:'Syne',sans-serif;font-size:1.8rem;font-weight:800;color:${color}">${val}</div>
+              <div style="font-size:0.65rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.05em;margin-top:2px">${lbl}</div>
+              <div style="font-size:0.68rem;color:var(--muted);margin-top:2px">${(val/total*100).toFixed(0)}%</div>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  // Meta details
+  document.getElementById('meta-content').innerHTML = `
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+      ${[
+        ['Algorithm', meta.algorithm?.replace(/_/g,' ').replace(/\b\w/g,c=>c.toUpperCase())],
+        ['Training Samples', (meta.training_samples||0).toLocaleString()],
+        ['Test Samples', (meta.test_samples||0).toLocaleString()],
+        ['Total Rows', (meta.rows||0).toLocaleString()],
+        ['Trained At', meta.trained_at ? new Date(meta.trained_at).toLocaleString() : '—'],
+      ].map(([l,v]) => `
+        <div style="background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:16px">
+          <div style="font-size:0.7rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.07em;margin-bottom:4px">${l}</div>
+          <div style="font-weight:600">${v}</div>
+        </div>
+      `).join('')}
+    </div>
+  `;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>History — ChainGuard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../css/dashboard.css"/>
+  <style>
+    .drawer-ov { display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:50; }
+    .drawer-ov.open { display:block; }
+    .detail-drawer { display:none;position:fixed;right:0;top:0;bottom:0;width:380px;background:var(--surface);border-left:1px solid var(--border);z-index:51;overflow-y:auto;padding:28px;font-family:var(--font-body); }
+    .detail-drawer.open { display:block;animation:slideIn 0.3s ease; }
+    @keyframes slideIn { from { transform:translateX(100%); } to { transform:none; } }
+    .filter-btn { padding:6px 12px;border-radius:7px;border:1px solid var(--border);background:var(--bg);color:var(--text2);font-size:12px;cursor:pointer;transition:all 0.2s; }
+    .filter-btn.active { border-color:var(--accent);background:rgba(0,229,160,0.1);color:var(--accent); }
+    .pg-btn { padding:5px 11px;border-radius:6px;border:1px solid var(--border);background:var(--surface2);color:var(--text2);font-size:12px;cursor:pointer; }
+    .pg-btn.active { border-color:var(--accent);background:rgba(0,229,160,0.12);color:var(--accent); }
+    .drawer-meta { display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px; }
+    .drawer-cell { background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:10px 12px; }
+    .drawer-cell .dc-label { font-size:0.68rem;color:var(--muted);text-transform:uppercase;letter-spacing:0.07em;margin-bottom:2px; }
+    .drawer-cell .dc-val { font-size:0.9rem;font-weight:600; }
+  </style>
+</head>
+<body>
+<div class="drawer-ov" id="drawerOv"></div>
+<div class="detail-drawer" id="detailDrawer"><div id="drawerContent"></div></div>
+
+<script src="../js/api.js"></script>
+<script src="../js/shell.js"></script>
+<script src="../js/history.js"></script>
+</body>
+</html>
